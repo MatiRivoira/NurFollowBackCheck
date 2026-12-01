@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>NUR FBC</title>
+    <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+
+    <div class="card">
+
+        <!-- Header -->
+        <header class="header">
+            <h1>NUR FBC</h1>
+            <p class="subtitle">Detectá quién no te sigue en Instagram</p>
+        </header>
+
+        <!-- Actions -->
+        <section class="actions">
+
+            <div class="buttons">
+                <button id="scan">Escanear</button>
+                <button id="compare" class="secondary">Comparar</button>
+            </div>
+
+            <div class="div-opciones-lista" id="opciones" style="display:none;">
+                <button class="abrir-perfiles" id="openAll" >
+                    Abrir todos los perfiles
+                </button>
+    
+                <button id="toggleVerified" class="secondary">
+                    Excluir verificados: OFF
+                </button>
+
+                <button id="resetearAmigos" class="secondary">
+                    Resetear amigos
+                </button>
+            </div>
+
+
+        </section>
+
+        <!-- Status -->
+        <div id="status" class="status idle">
+            Listo para escanear
+        </div>
+
+        <!-- Results -->
+        <section class="results">
+            <ul id="result"></ul>
+        </section>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>

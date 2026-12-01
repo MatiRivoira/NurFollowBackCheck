@@ -1,0 +1,281 @@
+:root {
+    --ig-purple: #833AB4;
+    --ig-pink: #E1306C;
+    --ig-orange: #F77737;
+    --ig-yellow: #FCAF45;
+    --ig-blue: #405DE6;
+
+    --bg-main: #0f1115;
+    --bg-card: #151922;
+    --bg-soft: #1f2433;
+    --bg-hover: #2c3245;
+    --text-main: #eaeaea;
+    --text-muted: #8b90a0;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 12px;
+    width: 420px;
+    background: var(--bg-main);
+    color: var(--text-main);
+}
+
+.card {
+    background: var(--bg-card);
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .4);
+}
+
+h1 {
+    margin: 0;
+    font-size: 18px;
+    text-align: center;
+}
+
+.subtitle {
+    margin: 4px 0 14px;
+    font-size: 12px;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+/* =========================
+   BOTONES PRINCIPALES
+========================= */
+.buttons, .div-opciones-lista {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.abrir-perfiles {
+    width: 100%;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform .1s ease, background .2s ease;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+/* Estilo por defecto para botones de acción principal en contenedores */
+.buttons button:not(.secondary),
+.div-opciones-lista button:not(.secondary) {
+    flex: 1;
+    background: linear-gradient(135deg,
+            var(--ig-purple),
+            var(--ig-pink),
+            var(--ig-orange));
+    color: white;
+}
+
+button.secondary {
+    flex: 1;
+    background: #242938;
+    color: #cbd0ff;
+}
+
+button.secondary:hover {
+    background: var(--bg-hover);
+}
+
+/* =========================
+   ESTADO Y ADVERTENCIAS
+========================= */
+.status {
+    margin-top: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.status.idle {
+    background: var(--bg-soft);
+    color: #aab0ff;
+}
+
+.status.loading {
+    background: #2a2f44;
+    color: #ffd479;
+    animation: pulse 1.2s infinite;
+}
+
+.status.done {
+    background: #1e3a2b;
+    color: #7dffb3;
+}
+
+.status.error {
+    background: #3a1e1e;
+    color: #ff8a8a;
+}
+
+.status.warning {
+    background: #3a3320;
+    color: #ffd479;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: .6; }
+    50% { opacity: 1; }
+}
+
+/* =========================
+   LISTA DE RESULTADOS
+========================= */
+#result {
+    margin-top: 10px;
+    list-style: none;
+    padding: 0;
+    max-height: 290px;
+    overflow-y: auto;
+}
+
+#result li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-soft);
+    padding: 6px 10px;
+    border-radius: 8px;
+    margin-bottom: 6px;
+    transition: background .2s;
+}
+
+#result li:hover {
+    background: var(--bg-hover);
+}
+
+#result a {
+    text-decoration: none;
+    color: #eaeaff;
+    font-size: 13px;
+    font-weight: 500;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+#result a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Botón Excluir dentro de cada item */
+#result li button.btn-exclude {
+    flex: 0 0 auto;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text-muted);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 4px 8px;
+    font-size: 11px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#result li button.btn-exclude:hover {
+    background: rgba(225, 48, 108, 0.2);
+    color: #ff8a8a;
+    border-color: rgba(225, 48, 108, 0.4);
+}
+
+/* Scrollbar */
+#result::-webkit-scrollbar {
+    width: 6px;
+}
+
+#result::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#result::-webkit-scrollbar-thumb {
+    background: var(--bg-hover);
+    border-radius: 10px;
+}
+
+#result::-webkit-scrollbar-thumb:hover {
+    background: var(--ig-pink);
+}
+
+/* =========================
+   TOGGLE EXCLUIR VERIFICADOS
+========================= */
+
+#toggleVerified {
+    position: relative;
+    overflow: hidden;
+    transition: 
+        background 0.25s ease,
+        box-shadow 0.25s ease,
+        color 0.25s ease;
+}
+
+/* Estado OFF (default) */
+#toggleVerified:not(.active) {
+    background: #242938;
+    color: #cfd3ff;
+}
+
+/* Hover OFF */
+#toggleVerified:not(.active):hover {
+    background: #2c3245;
+}
+
+/* Estado ON */
+#toggleVerified.active {
+    background: linear-gradient(135deg,
+        var(--ig-purple),
+        var(--ig-pink),
+        var(--ig-orange)
+    );
+    color: white;
+    box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.08),
+        0 0 12px rgba(225, 48, 108, 0.45);
+}
+
+/* Pequeño brillo animado ON */
+#toggleVerified.active::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        120deg,
+        transparent 30%,
+        rgba(255, 255, 255, 0.15),
+        transparent 70%
+    );
+    animation: shine 1.6s infinite;
+}
+
+/* Animación brillo */
+@keyframes shine {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(100%);
+    }
+}
