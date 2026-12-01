@@ -2,7 +2,7 @@
 
 <img src="icons/icono.png" width="128" alt="NUR FBC">
 
-# NUR FBC
+# Nur Follow Back Check
 
 **Detectá quién no te sigue de vuelta en Instagram, directo desde tu navegador.**
 Sin servidores, sin contraseñas y sin enviar datos a ningún lado.
