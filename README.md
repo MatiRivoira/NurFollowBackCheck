@@ -1,8 +1,22 @@
+<div align="center">
+
+<img src="icons/icono.png" width="128" alt="NUR FBC">
+
 # NUR FBC
 
 **Detectá quién no te sigue de vuelta en Instagram, directo desde tu navegador.**
+Sin servidores, sin contraseñas y sin enviar datos a ningún lado.
 
-NUR FBC es una extensión de Chrome (Manifest V3) que lee tus listas de seguidores y seguidos desde la propia página de Instagram, las compara y te muestra quién no te sigue de vuelta. Todo ocurre en tu navegador: sin servidores, sin contraseñas y sin enviar datos a ningún lado.
+![Chrome](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4?logo=googlechrome&logoColor=white)
+![Chromium](https://img.shields.io/badge/Chromium-Edge%20%7C%20Brave%20%7C%20Opera-2C2C2C?logo=googlechrome&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)
+![Idioma](https://img.shields.io/badge/idioma-espa%C3%B1ol%20%7C%20ingl%C3%A9s-success)
+
+</div>
+
+---
+
+NUR FBC es una extensión de Chrome (Manifest V3) que lee tus listas de seguidores y seguidos desde la propia página de Instagram, las compara y te muestra quién no te sigue de vuelta. Todo ocurre en tu navegador.
 
 ---
 
@@ -90,7 +104,7 @@ ig-follow-back-check/
 ├── popup.html        # Estructura de la interfaz
 ├── popup.css         # Estilos
 ├── popup.js          # Lógica de comparación, filtros y resultados
-└── icons/            # Íconos 16, 32, 48 y 128 px
+└── icons/            # Íconos 16, 32, 48 y 128 px (y icono.png para este README)
 ```
 
 ### Permisos
@@ -148,3 +162,11 @@ Para diagnosticar, abrí las herramientas de desarrollo (`F12`) en Instagram y r
 ## Aviso legal
 
 Este proyecto es independiente y **no está afiliado, asociado ni respaldado por Instagram ni por Meta**. Automatizar acciones sobre la plataforma puede ir en contra de sus términos de uso y, con un uso intensivo, podría provocar avisos de comportamiento automatizado en tu cuenta. Usalo con moderación y bajo tu propia responsabilidad.
+
+---
+
+<div align="center">
+
+Hecho por [@MatiRivoira](https://github.com/MatiRivoira)
+
+</div>
