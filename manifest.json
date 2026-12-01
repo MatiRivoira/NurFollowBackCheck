@@ -1,7 +1,7 @@
 {
     "manifest_version": 3,
-    "name": "NUR FBC",
-    "version": "1.0",
+    "name": "NurFBC",
+    "version": "2.0",
     "description": "Detecta usuarios que no te siguen",
     "permissions": [
         "storage",
